@@ -1,0 +1,33 @@
+
+name: LeetCode Animated Card
+
+on:
+  schedule:
+    - cron: "30 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  card:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: Sagargupta16/leetcode-card-action@v1
+        with:
+          username: E4kh4l
+          theme: dark
+          heatmap: true
+          accent: "#C9A96E"
+
+      - name: Commit animated card
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/leetcode.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "Update LeetCode animated card"
+            git push
+          fi
