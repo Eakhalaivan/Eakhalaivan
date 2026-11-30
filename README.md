@@ -279,20 +279,14 @@ A full-stack application for managing employee information and HR operations.
   </picture>
 </p>
 
-<h2>LeetCode Consistency Signal</h2>
+<h2 align="center">LEETCODE · CONSISTENCY SIGNAL</h2>
 
 <p align="center">
-  <picture>
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://leetcard.jacoblin.cool/E4kh4l?ext=heatmap&theme=light"
-    />
-    <img
-      src="https://leetcard.jacoblin.cool/E4kh4l?ext=heatmap&theme=dark"
-      width="100%"
-      alt="LeetCode contribution heatmap"
-    />
-  </picture>
+  <img
+    src="assets/leetcode.svg"
+    width="100%"
+    alt="Animated LeetCode activity and heatmap"
+  />
 </p>
 
 
